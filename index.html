@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALL SERVICE</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#090909;
+ color:white;
+}
+header{
+ background:#111;
+ padding:20px;
+ border-bottom:2px solid #d4af37;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:25px;font-weight:bold;color:#d4af37}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{
+ text-align:center;
+ padding:90px 15px;
+ background:linear-gradient(135deg,#111,#29200a);
+}
+h1{font-size:42px;color:#d4af37}
+.hero p{color:#ddd;font-size:17px}
+.btn{
+ display:inline-block;
+ background:#d4af37;
+ color:black;
+ padding:13px 25px;
+ border-radius:7px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:15px;
+}
+section{padding:50px 20px;text-align:center}
+h2{color:#d4af37}
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+ max-width:1000px;
+ margin:auto;
+}
+.card{
+ background:#171717;
+ border:1px solid #d4af37;
+ border-radius:12px;
+ padding:30px 15px;
+}
+.card h3{color:#d4af37}
+footer{
+ background:#111;
+ padding:25px;
+ text-align:center;
+ border-top:2px solid #d4af37;
+}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:5px;font-size:13px}
+ h1{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ALL SERVICE</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>WELCOME TO ALL SERVICE</h1>
+<p>আপনার প্রয়োজনীয় সকল সেবা এখন এক জায়গায়।</p>
+<a href="#services" class="btn">Explore Services</a>
+</div>
+
+<section id="services">
+<h2>OUR SERVICES</h2>
+<div class="services">
+<div class="card">
+<h3>💻 Online Service</h3>
+<p>অনলাইন প্রয়োজনীয় সেবা।</p>
+</div>
+<div class="card">
+<h3>📝 Form Fill Up</h3>
+<p>অনলাইন ফর্ম পূরণ সহায়তা।</p>
+</div>
+<div class="card">
+<h3>🎨 Graphic Design</h3>
+<p>লোগো ও ব্যানার ডিজাইন।</p>
+</div>
+<div class="card">
+<h3>📄 CV Making</h3>
+<p>প্রফেশনাল CV তৈরি।</p>
+</div>
+<div class="card">
+<h3>📱 Mobile Service</h3>
+<p>মোবাইল সংক্রান্ত সহায়তা।</p>
+</div>
+<div class="card">
+<h3>🤝 Other Services</h3>
+<p>অন্যান্য প্রয়োজনীয় সেবা।</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>CONTACT US</h2>
+<p>আপনার প্রয়োজনীয় সেবার জন্য যোগাযোগ করুন।</p>
+<a class="btn" href="https://wa.me/8801740740974">
+WhatsApp Contact
+</a>
+</section>
+
+<footer>
+© 2026 ALL SERVICE | All Rights Reserved
+</footer>
+
+</body>
+</html>
+  
